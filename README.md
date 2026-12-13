@@ -26,3 +26,7 @@ Aplikasi membaca bobot dari `weights/best_gabungan.pt` dan konfigurasi dari `wei
 ## Hasil eksperimen Colab
 
 Model untuk Gradio mencapai mAP50 62,36% pada 468 foto uji dataset gabungan. [Metrik dataset gabungan](weights/metrik_gabungan.json) · [Laporan eksperimen awal](output/eksperimen_yolov8n/README.md)
+
+## Overview Project
+
+Baca [ringkasan project](project_overview.md) di sini.
