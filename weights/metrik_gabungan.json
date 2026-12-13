@@ -1,0 +1,40 @@
+{
+  "model": "/content/drive/MyDrive/KULIAH/SEMESTER 5/COMVIS/UAS/hasil_colab/gabungan_20261213_152442_564692/best.pt",
+  "percobaan": "yolov8n_640",
+  "imgsz": 640,
+  "batch": 8,
+  "ultralytics": "8.4.234",
+  "pytorch": "2.14.1+cu130",
+  "ambang_demo": 0.344,
+  "ambang_dipilih_dari_validasi": true,
+  "target_map50_gabungan": 0.9,
+  "target_tercapai": false,
+  "map50_awal_pada_294_foto": 0.34900256259235213,
+  "perubahan_map50_baseline_poin_persen": 6.185544210997401,
+  "hasil_uji": [
+    {
+      "bagian": "gabungan",
+      "gambar": 468,
+      "precision": 0.6276704049325618,
+      "recall": 0.5975460122699386,
+      "mAP50": 0.6236159027786831,
+      "mAP50-95": 0.36654276821234066
+    },
+    {
+      "bagian": "road_damage_baseline",
+      "gambar": 294,
+      "precision": 0.4189324559223176,
+      "recall": 0.4970673730391825,
+      "mAP50": 0.41085800470232614,
+      "mAP50-95": 0.17815098503147783
+    },
+    {
+      "bagian": "potholes_yolov8",
+      "gambar": 174,
+      "precision": 0.6698743282190783,
+      "recall": 0.636085626911315,
+      "mAP50": 0.666861918084687,
+      "mAP50-95": 0.4119655293111514
+    }
+  ]
+}
