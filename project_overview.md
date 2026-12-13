@@ -3,9 +3,6 @@
 **Judul penelitian**  
 Pengembangan Aplikasi Deteksi Lubang Jalan pada Citra Menggunakan YOLOv8
 
-**Nama** Willy Suryawan  
-**NRP** 160424116
-
 ## 1. Tujuan dan ruang lingkup
 
 Proyek ini mengembangkan aplikasi deteksi objek untuk menemukan lubang pada satu foto jalan. Model YOLOv8n mendeteksi satu kelas, yaitu lubang jalan dengan label `0: pothole`. Aplikasi menampilkan letak setiap temuan dengan kotak pembatas, jumlah lubang yang terdeteksi, dan skor keyakinan tiap kotak. Ruang lingkup mencakup inferensi pada foto statis dan pelokalan objek dalam koordinat gambar.
