@@ -1,4 +1,4 @@
-# Laporan Progres Proyek Computer Vision — Minggu 12
+# Overview Project Computer Vision
 
 **Judul penelitian**  
 Pengembangan Aplikasi Deteksi Lubang Jalan pada Citra Menggunakan YOLOv8
